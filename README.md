@@ -1,24 +1,23 @@
 <div align="center">
-  <img height="150" src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif"  />
+ <img src="https://user-images.githubusercontent.com/74038190/212749447-bfb7e725-6987-49d9-ae85-2015e3e7cc41.gif" width="500">
+<br><br>
 </div>
 
 ###
 
 <div align="center">
   <a href="https://www.linkedin.com/in/nitin-chaudhary-451309329?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app " target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="linkedin logo"  />
-  </a>
+<!--     <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="linkedin logo"  />
+  </a> -->
 </div>
 
 ###
 
-<div align="center">
-  <img src="https://visitor-badge.laobi.icu/badge?page_id=nitin-7-7.nitin-7-7&"  />
-</div>
+
 
 ###
 
-<h1 align="center">hey there 👋</h1>
+<h2><img src="https://emojis.slackmojis.com/emojis/images/1531849430/4246/blob-sunglasses.gif?1531849430" width="30"/> नमस्ते (Namaste)🙏🏻, I'm NITIN CHAUDHARY! <img src="https://media.giphy.com/media/12oufCB0MyZ1Go/giphy.gif" width="50"></h2>
 
 ###
 
@@ -26,7 +25,7 @@
 
 ###
 
-<p align="left">Hi there, I'm Nitin Chaudhary 👋<br><br>🎓 Currently pursuing B.Tech from GLA University, Mathura<br>💻 Aspiring Developer | Learning and exploring the world of coding<br>🌱 Curious about: Programming, Technology, and how things work under the hood<br>🚀 Goal: To grow as a full-stack developer and contribute to impactful projects</p>
+<p align="left"<br><br>🎓 Currently pursuing B.Tech from GLA University, Mathura<br>💻 Aspiring Developer | Learning and exploring the world of coding<br>🌱 Curious about: Programming, Technology, and how things work under the hood<br>🚀 Goal: To grow as a full-stack developer and contribute to impactful projects</p>
 
 ###
 
